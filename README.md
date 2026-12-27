@@ -1,6 +1,6 @@
 Hands-on tutorials for prompt engineering of instruction-tuned LLMs
 
-### You can buy [Prompt Engineering Best Practices for Instruction-Tuned LLM](https://youssefhosni.gumroad.com/l/xsmguv) book from [here](https://youssefhosni.gumroad.com/l/xsmguv) ###
+### You can buy [Prompt Engineering Best Practices for Instruction-Tuned LLM](https://todatabeyond.com/books/prompt-engineering-2-agents-skills-and-loops) book from [here](https://todatabeyond.com/books/prompt-engineering-2-agents-skills-and-loops) ###
 
 [![Substack](https://img.shields.io/badge/Substack-%23006f5c.svg?style=for-the-badge&logo=substack&logoColor=FF6719)](https://youssefh.substack.com/)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yousefhosni)
